@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: int_world_bank_indicators_gdp
+    description: "Country-level and aggregate GDP indicators from the World Bank."
+
+    columns:
+      - name: source_id
+        tests:
+          - not_null
+
+      - name: country_id
+        tests:
+          - not_null
+
+      - name: indicator_code
+        tests:
+          - not_null
+
+      - name: year
+        tests:
+          - not_null
+
+      - name: unit
+        tests:
+          - not_null
+
+      - name: obs_status
+        tests:
+          - not_null

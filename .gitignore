@@ -1,0 +1,56 @@
+# Environment variables & secrets (NEVER commit these)
+.env
+.env.*
+*.pem
+*.key
+secrets.yaml
+credentials.json
+profiles.yml
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data & Database files (avoid committing large local datasets)
+*.csv
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+data/raw/
+data/temp/
+
+# Logs & Runtime
+logs/
+*.log
+*.pid
+
+# Docker & Airflow local artifacts
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+.venv*
+__pycache__

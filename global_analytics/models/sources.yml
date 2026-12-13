@@ -1,0 +1,27 @@
+version: 2
+
+sources:
+  - name: world_bank
+    database: raw
+    schema: raw
+    description: "Raw World Bank indicator data ingested through dlt."
+
+    tables:
+      - name: world_bank_indicators_gdp
+        description: "Country-level and aggregate economic indicators from the World Bank."
+        columns:
+          - name: source_id
+            tests:
+              - not_null
+
+          - name: country_id
+            tests:
+              - not_null
+
+          - name: indicator_code
+            tests:
+              - not_null
+
+          - name: year
+            tests:
+              - not_null

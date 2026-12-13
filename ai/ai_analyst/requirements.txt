@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+openai
+pydantic-settings
+clickhouse-connect
+sqlglot
+streamlit
+requests
+python-dotenv
+pytest
+dotenv
+pydantic_settings

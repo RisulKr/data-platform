@@ -1,0 +1,9 @@
+dlt[clickhouse]
+dbt-core
+dbt-clickhouse
+boto3
+requests
+psycopg
+asyncpg
+apache-airflow-providers-fab
+openai
